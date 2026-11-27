@@ -1,0 +1,19 @@
+{
+  "method": "Collisionless DM-spike energy-budget diagnostic and halo-feedback baseline (Kavanagh et al. 2020)",
+  "validated_domain": "Newtonian circular IMRI/EMRI inspiral (q = m2/m1 << 1) in a collisionless power-law dark-matter spike down to r_ISCO; benchmarked at (m1, m2) = (1e3, 1), (1e4, 1), (1e5, 1) Msun and q = 1e-3, gamma = 7/3.",
+  "assumptions": [
+    "Newtonian circular-orbit energy balance with quadrupole GW radiation reaction and Chandrasekhar dynamical friction.",
+    "Static-spike assumption is treated as a warning diagnostic whenever Delta E_DF(r_2, r_ISCO) / Delta U_DM(r_sp) >= O(1).",
+    "Dynamic halo feedback evolves the phase-space distribution f(E, t), reconstructs rho_DM(r, t), and re-evaluates local drag."
+  ],
+  "units": "Astrophysical units (M_sun, G, c) with mass ratio q = m2/m1; N-body calibrated Coulomb logarithm ln Lambda = ln sqrt(m1/m2); radial quadrature in x = ln r.",
+  "failure_modes": [
+    "Confusing Fig. 2 companion mass (m2 = 1 Msun) with Table I companion mass (m2 = 1.4 Msun).",
+    "Using older ln(1/q) Coulomb logarithm convention without flagging convention mismatch.",
+    "Treating static-spike dephasing (Delta N = 2.1e5 at q=1e-3, gamma=7/3) as physical when energy budget exceeds binding energy (dynamic value Delta N = 3.1e3)."
+  ],
+  "provenance_refs": [
+    "Kavanagh et al. 2020, PRD 102, 083006 (arXiv:2002.12811), Fig. 2 & Table I",
+    "Skills/emri-environment/SKILL.md#method-seed-kavanagh-2020-baseline-fig-2-reproduced-and-audited"
+  ]
+}

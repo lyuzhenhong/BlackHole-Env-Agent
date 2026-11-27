@@ -1,0 +1,68 @@
+{
+  "imported_date": "2026-10-09",
+  "source_context": "User-provided Black_Hole_Environment workspace",
+  "copy_policy": "Byte-for-byte copies, no changes to scientific content or source workspace",
+  "snapshot_notice": "Queues, pending work and references describe the original research snapshot, not an automatically updated task schedule",
+  "files": [
+    {
+      "path": "Skills/black-hole-environment/SKILL.md",
+      "role": "research_skill",
+      "bytes": 5498,
+      "sha256": "3174f93ede53271533fa36f07f91e90d7b5a41e04f2e23f84bd9e8b73f454d1f"
+    },
+    {
+      "path": "Skills/emri-environment/SKILL.md",
+      "role": "research_skill",
+      "bytes": 4801,
+      "sha256": "bb94ce0fe17def05c048208d21c0fa501f69d0d920c9017de61e6ebf93b22dcf"
+    },
+    {
+      "path": "Skills/dm-spike/SKILL.md",
+      "role": "research_skill",
+      "bytes": 2994,
+      "sha256": "ad5ec0df18e3de48e6df7157d6e81142c7f2b5a6548c6e07eb6778ed1c958508"
+    },
+    {
+      "path": "Skills/bh-merger/SKILL.md",
+      "role": "research_skill",
+      "bytes": 2966,
+      "sha256": "641a6212f987b11b62894679d2ba5a97154cef3d52368e00aba01dae90684c2c"
+    },
+    {
+      "path": "Literature_Notes/Skills/batch_rough_notes_skill.md",
+      "role": "workflow_protocol",
+      "bytes": 5325,
+      "sha256": "c1387f5bedd4a7b5475bff2a61fb3127d1cea6fbe4577955f4f3e68b824f1602"
+    },
+    {
+      "path": "Literature_Notes/Skills/detailed_reading_skill.md",
+      "role": "workflow_protocol",
+      "bytes": 11089,
+      "sha256": "b10eb5466539857c3494d42d8b6cca7c8c92e8317da0a8dfe5ef67ff9fa89be2"
+    },
+    {
+      "path": "Reproductions/Skills/reproduction_workflow_skill.md",
+      "role": "workflow_protocol",
+      "bytes": 5741,
+      "sha256": "55d03334dfb538f9c525f58560e28f35c453504cf40c953ac933b649daabb730"
+    },
+    {
+      "path": "Workflow/LLM_Workflow.md",
+      "role": "supporting_context",
+      "bytes": 4410,
+      "sha256": "97424eb4c6c98ff3be8e0ca902195ae158718c186c61ebc9f9b6c275b6a86d27"
+    },
+    {
+      "path": "Workflow/Three_Track_Plan.md",
+      "role": "supporting_context",
+      "bytes": 7913,
+      "sha256": "1fa4a4a96e872a3dad5886884f169decaf7f1f30eb2c799df95780f0f21ccabf"
+    },
+    {
+      "path": "Research_Index.md",
+      "role": "supporting_context",
+      "bytes": 12042,
+      "sha256": "d201b39b9780190f71eac80e3cff0f2a2d9dc5802dd80b23fe01d9517d0a4d42"
+    }
+  ]
+}

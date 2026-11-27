@@ -1,0 +1,8 @@
+{
+  "decision": "REPAIR",
+  "reviewer": "Fill actual reviewer identifier",
+  "reviewer_role": "model_auditor",
+  "reason": "List bounded corrections or blockers",
+  "checks": [],
+  "human_approval": false
+}

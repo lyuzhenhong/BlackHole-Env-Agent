@@ -1,0 +1,19 @@
+{
+  "sources_read": [
+    "Kavanagh et al. (2020), arXiv:2002.12811, Fig. 2 and Table I",
+    "Skills/emri-environment/SKILL.md (Kavanagh 2020 audited seed section)"
+  ],
+  "commands": [
+    "log-radius quadrature check against hypergeometric analytic form (rel err ~1e-15)"
+  ],
+  "verified_claims": [
+    "Fig. 2 plateau values match ~17.04, 0.93, 0.049 for m1 = 1e3, 1e4, 1e5 Msun with m2 = 1 Msun",
+    "Vacuum limit (rho_DM -> 0) recovers Peters quadrupole inspiral"
+  ],
+  "open_questions": [
+    "Eccentric (p, e) orbit-averaged drag deferred to Yue_2019"
+  ],
+  "next_action": "Audit reproduction against Fig. 2 and Table I parameter separation before promoting method card",
+  "requires_visual": false,
+  "visual_status": "inspected"
+}

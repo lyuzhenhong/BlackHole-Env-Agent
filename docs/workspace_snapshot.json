@@ -1,0 +1,323 @@
+{
+  "scope": "Readonly inventory snapshot, not a scientific validation of every paper or the latest stage of every item",
+  "date": "2026-10-09",
+  "papers": [
+    {
+      "title": "Gondolo and Silk 1999, Dark matter annihilation at the galactic center",
+      "theme": "Black Hole With Dark Matter Spike (intrinsic spike properties)",
+      "source": "Papers/Black_Hole_with_Dark_Matter_Spike/Basic_Literatures_Adiabatic_Growth/",
+      "latex_source": "none found",
+      "recorded_status": "triage",
+      "priority": "reference"
+    },
+    {
+      "title": "Sadeghian et al. 2013, Dark-matter distributions around massive black holes",
+      "theme": "Black Hole With Dark Matter Spike (intrinsic spike properties)",
+      "source": "Papers/Black_Hole_with_Dark_Matter_Spike/Basic_Literatures_Adiabatic_Growth/",
+      "latex_source": "none found",
+      "recorded_status": "queued",
+      "priority": "high"
+    },
+    {
+      "title": "Ferrer et al. 2017, Dark matter spikes near Kerr black holes",
+      "theme": "Black Hole With Dark Matter Spike (intrinsic spike properties)",
+      "source": "Papers/Black_Hole_with_Dark_Matter_Spike/Basic_Literatures_Adiabatic_Growth/",
+      "latex_source": "none found",
+      "recorded_status": "queued",
+      "priority": "medium"
+    },
+    {
+      "title": "Dosopoulou 2024, Dynamical friction in dark matter spikes",
+      "theme": "Black Hole With Dark Matter Spike (intrinsic spike properties)",
+      "source": "Papers/Black_Hole_with_Dark_Matter_Spike/",
+      "latex_source": "Papers/Black_Hole_with_Dark_Matter_Spike/latex_sources/Dosopoulou_2024/",
+      "recorded_status": "queued",
+      "priority": "high"
+    },
+    {
+      "title": "Fischer and Sagunski 2024, Dynamical friction from SIDM",
+      "theme": "Black Hole With Dark Matter Spike (intrinsic spike properties)",
+      "source": "Papers/Black_Hole_with_Dark_Matter_Spike/",
+      "latex_source": "Papers/Black_Hole_with_Dark_Matter_Spike/latex_sources/Fischer_Sagunski_2024/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Chan and Lee 2024, Evidence for a density spike in OJ 287",
+      "theme": "Black Hole With Dark Matter Spike (intrinsic spike properties)",
+      "source": "Papers/Black_Hole_with_Dark_Matter_Spike/",
+      "latex_source": "Papers/Black_Hole_with_Dark_Matter_Spike/latex_sources/Chan_Lee_2024/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Bertone et al. 2025, Dark Matter Mounds",
+      "theme": "Black Hole With Dark Matter Spike (intrinsic spike properties)",
+      "source": "Papers/Black_Hole_with_Dark_Matter_Spike/",
+      "latex_source": "Papers/Black_Hole_with_Dark_Matter_Spike/latex_sources/Bertone_2025/",
+      "recorded_status": "queued",
+      "priority": "medium"
+    },
+    {
+      "title": "Deb et al. 2025, Evidence of spike around OJ 287 primary",
+      "theme": "Black Hole With Dark Matter Spike (intrinsic spike properties)",
+      "source": "Papers/Black_Hole_with_Dark_Matter_Spike/",
+      "latex_source": "Papers/Black_Hole_with_Dark_Matter_Spike/latex_sources/Deb_2025/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Kavanagh et al. 2020, Detecting dark matter around black holes with gravitational waves",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Kavanagh_2020/",
+      "recorded_status": "skill",
+      "priority": "high"
+    },
+    {
+      "title": "Li et al. 2022, Probing dark matter spikes via EMRIs",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Li_2022/",
+      "recorded_status": "triage",
+      "priority": "high"
+    },
+    {
+      "title": "Yue 2019, Dark matter minispike and eccentricity enhancement",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Yue_2019/",
+      "recorded_status": "source-checked",
+      "priority": "high"
+    },
+    {
+      "title": "Speeney et al. 2022, Impact of relativistic corrections on the detectability of dark-matter spikes with gravitational waves",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "none found",
+      "recorded_status": "read",
+      "priority": "high"
+    },
+    {
+      "title": "Banik et al. 2025, SIDM echoes from BBH mergers",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Banik_2025/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Vicente and Cardoso 2022, Dynamical friction of black holes in ultralight dark matter",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Vicente_Cardoso_2022/",
+      "recorded_status": "queued",
+      "priority": "high"
+    },
+    {
+      "title": "Brito and Shah 2023, EMRIs into scalar clouds",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Brito_Shah_2023/",
+      "recorded_status": "queued",
+      "priority": "high"
+    },
+    {
+      "title": "Cole et al. 2023, Distinguishing environmental effects on waveforms",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Cole_2023/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Duque 2024, EMRIs in ultralight dark matter",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Duque_2024/",
+      "recorded_status": "triage",
+      "priority": "high"
+    },
+    {
+      "title": "Boey et al. 2024, Dynamical friction and black holes in ULDM solitons",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Boey_2024/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Dyson et al. 2025, Environmental effects in EMRIs in Kerr",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Dyson_2025/",
+      "recorded_status": "triage",
+      "priority": "high"
+    },
+    {
+      "title": "Li et al. 2025, EMRI within ultralight scalar cloud I",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Li_2025/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Mitra et al. 2025, EMRIs in rotating dark matter spikes",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Mitra_2025/",
+      "recorded_status": "queued",
+      "priority": "high"
+    },
+    {
+      "title": "Polcar and Witzany 2025, Relativistic inspirals into black holes surrounded by matter",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Polcar_Witzany_2025/",
+      "recorded_status": "triage",
+      "priority": "high"
+    },
+    {
+      "title": "Xu et al. 2026, Resonances as scalar-cloud signatures in eccentric EMRIs",
+      "theme": "EMRI With Environment",
+      "source": "Papers/EMRI_with_Environment/",
+      "latex_source": "Papers/EMRI_with_Environment/latex_sources/Xu_2026/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Nishikawa et al. 2019, PBH mergers in dark-matter spikes",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Nishikawa_2019/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Annulli et al. 2020, Response of ULDM to SMBHs and binaries",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Annulli_2020/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Bamber et al. 2023, Black hole merger simulations in wave DM",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Bamber_2023/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Alonso-Alvarez et al. 2024, SIDM solves final parsec problem",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Alonso-Alvarez_2024/",
+      "recorded_status": "source-checked",
+      "priority": "high"
+    },
+    {
+      "title": "Aurrekoetxea et al. 2024, Equal-mass BH mergers in wave DM",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Aurrekoetxea_2024_WaveDM/",
+      "recorded_status": "queued",
+      "priority": "medium"
+    },
+    {
+      "title": "Aurrekoetxea et al. 2024, Self-interacting scalar DM around BBHs",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Aurrekoetxea_2024_ScalarDM/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Chakravarti et al. 2025, Effect of ULDM on compact binary mergers",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Chakravarti_2025/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Machet and Salo 2025, Scalar fields from nonlinear sigma models",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Machet_Salo_2025/",
+      "recorded_status": "triage",
+      "priority": "low"
+    },
+    {
+      "title": "Boey et al. 2025, SMBH binaries in ULDM solitons",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Boey_2025/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Kim and Yang 2025, Resonating BBHs within ULDM",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Kim_Yang_2025/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Cheng et al. 2025, Dephasing in BBH mergers surrounded by scalar clouds",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Cheng_2025/",
+      "recorded_status": "triage",
+      "priority": "medium"
+    },
+    {
+      "title": "Guo et al. 2025, Ultralight boson ionization from comparable-mass BBHs",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Guo_2025/",
+      "recorded_status": "queued",
+      "priority": "medium"
+    },
+    {
+      "title": "Sarkar 2025, ULDM self-coupling via GW background",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "Papers/Black_Hole_Merger_with_Environment/latex_sources/Sarkar_2025/",
+      "recorded_status": "triage",
+      "priority": "low"
+    },
+    {
+      "title": "Roy et al. 2025, Scalar fields around black hole binaries in LVK",
+      "theme": "Black Hole Merger With Environment",
+      "source": "Papers/Black_Hole_Merger_with_Environment/",
+      "latex_source": "none found",
+      "recorded_status": "triage",
+      "priority": "extension"
+    },
+    {
+      "title": "Bertone 2024, Dark matter, black holes, and gravitational waves",
+      "theme": "Reviews (context)",
+      "source": "Papers/Reviews/",
+      "latex_source": "Papers/Reviews/latex_sources/Bertone_2024/",
+      "recorded_status": "triage",
+      "priority": "context"
+    }
+  ],
+  "inventory_count": 38,
+  "rough_note_count": 38,
+  "themes": [
+    "EMRI with environment",
+    "Dark-matter spike",
+    "Black-hole merger"
+  ],
+  "note": "Research_Index.md and paper-local READMEs can disagree on stage; this snapshot preserves the index instead of silently reconciling records.",
+  "source_fingerprints": {
+    "Research_Index.md": "d201b39b9780190f71eac80e3cff0f2a2d9dc5802dd80b23fe01d9517d0a4d42",
+    "Workflow/LLM_Workflow.md": "97424eb4c6c98ff3be8e0ca902195ae158718c186c61ebc9f9b6c275b6a86d27",
+    "Workflow/Three_Track_Plan.md": "1fa4a4a96e872a3dad5886884f169decaf7f1f30eb2c799df95780f0f21ccabf"
+  }
+}

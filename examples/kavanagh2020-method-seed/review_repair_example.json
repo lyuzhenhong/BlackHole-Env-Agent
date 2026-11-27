@@ -1,0 +1,13 @@
+{
+  "decision": "REPAIR",
+  "reviewer": "strong-model-auditor",
+  "reviewer_role": "model_auditor",
+  "reason": "Initial run used Table I m2 = 1.4 Msun for Fig. 2 benchmarks; re-run Fig. 2 with m2 = 1.0 Msun while keeping Table I parameters separate.",
+  "checks": [
+    {
+      "name": "Fig. 2 vs Table I parameter separation",
+      "passed": false
+    }
+  ],
+  "human_approval": false
+}

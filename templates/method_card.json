@@ -1,0 +1,8 @@
+{
+  "method": "Method name and narrow purpose",
+  "validated_domain": "Only the parameter/approximation domain actually checked",
+  "assumptions": ["Explicit physical assumptions"],
+  "units": "Unit system and conversion conventions",
+  "failure_modes": ["Known numerical or interpretation failure"],
+  "provenance_refs": ["Source equations and accepted validation records"]
+}

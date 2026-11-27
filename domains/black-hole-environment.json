@@ -1,0 +1,18 @@
+{
+  "domain": "black-hole-environment",
+  "description": "Black hole environmental effects in gravitational-wave physics",
+  "themes": {
+    "emri": {
+      "label": "EMRI With Environment",
+      "skill_path": "Skills/emri-environment/SKILL.md"
+    },
+    "spike": {
+      "label": "Black Hole With Dark Matter Spike",
+      "skill_path": "Skills/dm-spike/SKILL.md"
+    },
+    "merger": {
+      "label": "Black Hole Merger With Environment",
+      "skill_path": "Skills/bh-merger/SKILL.md"
+    }
+  }
+}

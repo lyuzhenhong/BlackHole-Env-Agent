@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+runs/
+.writer.lock
+.DS_Store
+._*
+.venv/
+.env
+.env.*
+examples/demo-job/

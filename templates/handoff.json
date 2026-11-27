@@ -1,0 +1,9 @@
+{
+  "sources_read": ["List only primary source/evidence actually inspected"],
+  "commands": [],
+  "verified_claims": [],
+  "open_questions": ["Record uncertainty instead of silently treating it as resolved"],
+  "next_action": "Request a bounded audit of this stage",
+  "requires_visual": false,
+  "visual_status": "not_required"
+}
