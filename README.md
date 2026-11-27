@@ -1,7 +1,5 @@
 # BlackHole-Env-Agent
 
-> [ResearchTree](https://github.com/lyuzhenhong/ResearchTree) · [Research-Trellis](https://github.com/lyuzhenhong/Research-Trellis) · [Research-Skills](https://github.com/lyuzhenhong/Research-Skills) · **BlackHole-Env-Agent**
-
 **A human-supervised domain research agent prototype and accumulative knowledge workflow for theoretical physics, grounded in black-hole environmental effects.**
 
 [中文详细文档（Detailed Documentation in Chinese）](#从研究问题到可复用方法) · [Kavanagh 2020 Worked Walkthrough](examples/kavanagh2020-method-seed/README.md) · [License (MIT)](LICENSE)
@@ -16,15 +14,6 @@ Instead of treating an LLM as an unconstrained autonomous physicist, this reposi
 2. **Problem-driven derivation & bounded calculation targets** (`reading` -> `target`), separating low-cost execution from strong-model audit and researcher target selection.
 3. **Verifiable reproduction & honest failure retention** (`reproduction`), keeping `REPAIR` and `BLOCKED` attempts traceable.
 4. **Accumulative domain memory** (`memory`), promoting researcher-approved `method_card` artifacts (validated domain, assumptions, units, failure modes, provenance) into theme skills (`Skills/*/SKILL.md`) via `research_flow.cli export-method`.
-
-### Ecosystem Role
-
-| Layer | Repository | Focus |
-| --- | --- | --- |
-| Research Organization | [ResearchTree](https://github.com/lyuzhenhong/ResearchTree) | Tree-structured research memory, roadmaps, phase notes, and human decision gates |
-| Task & Agent Governance | [Research-Trellis](https://github.com/lyuzhenhong/Research-Trellis) | Multi-agent task boundaries, hooks, specs, and cross-session handoffs |
-| Portable Capabilities | [Research-Skills](https://github.com/lyuzhenhong/Research-Skills) | Cross-topic skills (`research-idea-check`, `research-topic-survey`, `research-tree-markdown`, writing) |
-| Domain Agent Prototype | **BlackHole-Env-Agent** (this repo) | Domain-specific theoretical-physics protocols, 38-paper snapshot, theme skills, and evidence-gated CLI |
 
 ### Quick Start (Python 3.10+, Standard Library Only)
 
@@ -86,7 +75,7 @@ flowchart TD
 
 ## 当前边界与向一般理论物理 Agent 演进
 
-当前 `research_flow.cli` 提供阶段状态机、证据哈希校验与方法卡导出，不自动调用大模型、自动读取论文或独立裁决物理正确性；多模型会话之间目前仍由研究者与 [Research-Trellis](https://github.com/lyuzhenhong/Research-Trellis) 协同衔接。
+当前 `research_flow.cli` 提供阶段状态机、证据哈希校验与方法卡导出，不自动调用大模型、自动读取论文或独立裁决物理正确性；多模型会话之间目前仍由研究者手动协调。
 
 下一步将围绕以下路径把该垂类原型推广到一般理论物理研究：
 
